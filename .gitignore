@@ -1,0 +1,8 @@
+# Windows-Müll, der nicht ins Repo gehört
+Thumbs.db
+desktop.ini
+[Dd]esktop.ini
+
+# Notizflächen / temporäre Dateien
+*.tmp
+*~

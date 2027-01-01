@@ -4,6 +4,8 @@ Statische Marketing-Website für den Service „PDF-Zugfertig" von Christian Sta
 PDF-Rechnungen werden als ZUGFeRD-Hybrid-E-Rechnungen (PDF/A-3 + eingebettetes EN-16931-XML)
 zugestellt. Reines HTML/CSS/JS, kein Build-Schritt, bereit für GitHub Pages.
 
+**🌐 Live-Seite:** <https://luger1967.github.io/pdf-zugfertig/>
+
 ## Inhalt
 
 | Datei              | Zweck                                        |
